@@ -7,90 +7,47 @@
   <meta name="description" content="Raisoni College Hub — browse and share previous-year and important questions." />
   <title>Raisoni College Hub</title>
   <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="uploads.css" />
 </head>
 <body>
   <header class="navbar">
-    <a class="brand" href="#top" aria-label="Raisoni College Hub home">
-      <span class="brand-mark">R</span>
-      <span><strong>Raisoni</strong><small>College Hub</small></span>
-    </a>
+    <a class="brand" href="#top" aria-label="Raisoni College Hub home"><span class="brand-mark">R</span><span><strong>Raisoni</strong><small>College Hub</small></span></a>
     <nav class="nav-actions" aria-label="Main navigation">
-      <a class="nav-link active" href="#branches">Explore</a>
-      <a class="nav-link" href="#upload">Contribute</a>
+      <a class="nav-link active" href="#branches">Explore</a><a class="nav-link" href="#upload">Contribute</a>
       <button class="icon-button" id="shareButton" aria-label="Share this website" title="Share this website">↗</button>
       <button class="primary-button nav-upload" id="openUpload">Upload <span>+</span></button>
     </nav>
   </header>
-
   <main id="top">
     <section class="hero" id="explore">
-      <div class="hero-copy">
-        <span class="eyebrow"><span class="sparkle">✦</span> YOUR CAMPUS STUDY SPACE</span>
-        <h1>Study together.<br /><span>Shine brighter.</span></h1>
-        <p>A shared place to find and contribute previous-year questions and important questions for your branch and semester.</p>
-        <div class="hero-actions">
-          <a class="primary-button" href="#branches">Find questions <span>→</span></a>
-          <button class="secondary-button" id="heroShare">Share with friends <span>↗</span></button>
-        </div>
-        <div class="hero-note"><span class="online-dot"></span> Made for Raisoni students, by Raisoni students</div>
-      </div>
-      <div class="hero-art" aria-hidden="true">
-        <div class="art-blob"></div><div class="art-star star-a">✦</div><div class="art-star star-b">✧</div>
-        <div class="paper paper-back"><i></i><i></i><i></i></div>
-        <div class="paper paper-front"><span class="paper-label">STUDY NOTES</span><b>You've<br />got this!</b><div class="paper-lines"><i></i><i></i><i></i></div><span class="paper-heart">♥</span></div>
-        <div class="bubble bubble-pyq">✿ &nbsp; PYQs</div><div class="bubble bubble-share">♡ &nbsp; Share & learn</div>
-      </div>
+      <div class="hero-copy"><span class="eyebrow"><span class="sparkle">✦</span> YOUR CAMPUS STUDY SPACE</span><h1>Study together.<br /><span>Shine brighter.</span></h1><p>A shared place to find and contribute previous-year questions and important questions for your branch and semester.</p><div class="hero-actions"><a class="primary-button" href="#branches">Find questions <span>→</span></a><button class="secondary-button" id="heroShare">Share with friends <span>↗</span></button></div><div class="hero-note"><span class="online-dot"></span> Made for Raisoni students, by Raisoni students</div></div>
+      <div class="hero-art" aria-hidden="true"><div class="art-blob"></div><div class="art-star star-a">✦</div><div class="art-star star-b">✧</div><div class="paper paper-back"><i></i><i></i><i></i></div><div class="paper paper-front"><span class="paper-label">STUDY NOTES</span><b>You've<br />got this!</b><div class="paper-lines"><i></i><i></i><i></i></div><span class="paper-heart">♥</span></div><div class="bubble bubble-pyq">✿ &nbsp; PYQs</div><div class="bubble bubble-share">♡ &nbsp; Share & learn</div></div>
     </section>
-
-    <section class="branches-section" id="branches">
-      <div class="section-heading">
-        <div><span class="eyebrow">PICK UP WHERE YOU ARE</span><h2>Explore by branch</h2><p class="section-subtitle">Choose your branch, then select a semester.</p></div>
-        <label class="search-box"><span aria-hidden="true">⌕</span><input id="branchSearch" type="search" placeholder="Find your branch…" aria-label="Search branches" /></label>
-      </div>
-      <div class="branch-grid" id="branchGrid"></div>
-    </section>
-
-    <section class="resource-section" id="resourceSection" hidden>
-      <button class="back-button" id="backButton">← All branches</button>
-      <div class="resource-header"><div><span class="eyebrow">YOUR STUDY SPACE</span><h2 id="selectedBranchName">Branch</h2></div><span class="resource-tip">Pick a semester to see shared uploads</span></div>
-      <div class="semester-tabs" id="semesterTabs" aria-label="Choose semester"></div>
-      <div class="filter-row" id="typeFilters" aria-label="Filter resources">
-        <button class="filter-chip active" data-filter="All">All uploads</button>
-        <button class="filter-chip" data-filter="PYQ">PYQs</button>
-        <button class="filter-chip" data-filter="Important Questions">Important questions</button>
-        <button class="filter-chip" data-filter="Mid Semester">Mid semester</button>
-        <button class="filter-chip" data-filter="End Semester">End semester</button>
-      </div>
-      <div class="resource-board"><div class="panel-head"><h3 id="semesterTitle">Semester 1</h3><span id="resourceCount">0 uploads</span></div><div id="resourceList" class="resource-list"></div></div>
-    </section>
-
-    <section class="upload-section" id="upload">
-      <div class="upload-deco" aria-hidden="true">♡</div>
-      <div><span class="eyebrow">A LITTLE HELP GOES A LONG WAY</span><h2>Share what helped you.</h2><p>Have a question paper or useful question set? Add it to the hub for your classmates.</p></div>
-      <button class="primary-button" id="uploadSectionButton">Contribute a file <span>↑</span></button>
-    </section>
-    <p class="privacy-note">Uploads in this demo are saved only in your browser. To share files with everyone, the site needs connected file storage and moderation.</p>
+    <section class="branches-section" id="branches"><div class="section-heading"><div><span class="eyebrow">PICK UP WHERE YOU ARE</span><h2>Explore by branch</h2><p class="section-subtitle">Choose your branch, then select a semester.</p></div><label class="search-box"><span aria-hidden="true">⌕</span><input id="branchSearch" type="search" placeholder="Find your branch…" aria-label="Search branches" /></label></div><div class="branch-grid" id="branchGrid"></div></section>
+    <section class="resource-section" id="resourceSection" hidden><button class="back-button" id="backButton">← All branches</button><div class="resource-header"><div><span class="eyebrow">YOUR STUDY SPACE</span><h2 id="selectedBranchName">Branch</h2></div><span class="resource-tip">Approved community uploads</span></div><div class="semester-tabs" id="semesterTabs" aria-label="Choose semester"></div><div class="filter-row" id="typeFilters"><button class="filter-chip active" data-filter="All">All uploads</button><button class="filter-chip" data-filter="PYQ">PYQs</button><button class="filter-chip" data-filter="Important Questions">Important questions</button><button class="filter-chip" data-filter="Mid Semester">Mid semester</button><button class="filter-chip" data-filter="End Semester">End semester</button></div><div class="resource-board"><div class="panel-head"><h3 id="semesterTitle">Semester 1</h3><span id="resourceCount">0 uploads</span></div><div id="resourceList" class="resource-list"></div></div></section>
+    <section class="upload-section" id="upload"><div class="upload-deco" aria-hidden="true">♡</div><div><span class="eyebrow">A LITTLE HELP GOES A LONG WAY</span><h2>Share what helped you.</h2><p>Anyone can submit a PDF or type important questions. After setup, approved uploads can be found by everyone.</p></div><button class="primary-button" id="uploadSectionButton">Contribute a file <span>↑</span></button></section>
+    <p class="privacy-note">Uploads are sent to the shared question bank and held for review before appearing publicly. Public uploads require the one-time setup described in README.</p>
   </main>
-
-  <dialog id="uploadModal">
-    <form id="uploadForm">
-      <div class="modal-header"><div><span class="eyebrow">CONTRIBUTE TO THE HUB</span><h2>Share a question file</h2></div><button type="button" class="close-button" id="closeModal" aria-label="Close">×</button></div>
-      <p class="modal-intro">Add a little context so classmates can find it easily.</p>
-      <div class="form-grid">
-        <label>Branch<select id="uploadBranch" required></select></label>
-        <label>Semester<select id="uploadSemester" required></select></label>
-        <label>Subject name<input id="subjectName" required placeholder="Enter the subject name" /></label>
-        <label>Resource type<select id="questionType" required><option>PYQ</option><option>Important Questions</option><option>Mid Semester</option><option>End Semester</option></select></label>
-        <label class="full-width">Year<input id="questionYear" type="number" min="2000" max="2030" placeholder="2025" required /></label>
-        <label class="full-width dropzone" id="dropzone"><input id="fileInput" type="file" accept=".pdf,.jpg,.jpeg,.png" required /><span class="upload-icon">↑</span><strong id="fileLabel">Choose or drop a PDF/image</strong><small>PDF, JPG or PNG · up to 10 MB</small></label>
-      </div>
-      <p class="local-warning">Demo mode: this records the upload details in this browser only. The file is not sent to a server.</p>
-      <button class="primary-button submit-button" type="submit">Save upload <span>♡</span></button>
-    </form>
-  </dialog>
-
+  <dialog id="uploadModal"><form id="uploadForm">
+    <div class="modal-header"><div><span class="eyebrow">CONTRIBUTE TO THE HUB</span><h2>Share a question</h2></div><button type="button" class="close-button" id="closeModal" aria-label="Close">×</button></div>
+    <p class="modal-intro">Add a little context so classmates can find it easily.</p>
+    <div class="form-grid">
+      <label>Branch<select id="uploadBranch" required></select></label><label>Semester<select id="uploadSemester" required></select></label>
+      <label>Subject name<input id="subjectName" maxlength="120" required placeholder="Enter the subject name" /></label>
+      <label>Resource type<select id="questionType" required><option>PYQ</option><option>Important Questions</option><option>Mid Semester</option><option>End Semester</option></select></label>
+      <label class="full-width">Year<input id="questionYear" type="number" min="2000" max="2030" required placeholder="2025" /></label>
+      <div class="full-width mode-switch" role="group" aria-label="Choose what to contribute"><button type="button" class="mode-button active" data-mode="pdf">Upload PDF/image</button><button type="button" class="mode-button" data-mode="text">Type questions</button></div>
+      <label class="full-width dropzone" id="dropzone"><input id="fileInput" type="file" accept=".pdf,.jpg,.jpeg,.png,application/pdf,image/jpeg,image/png" /><span class="upload-icon">↑</span><strong id="fileLabel">Choose or drop a PDF/image</strong><small>PDF, JPG or PNG · up to 10 MB</small></label>
+      <label class="full-width question-entry" id="questionEntry" hidden>Important questions<textarea id="questionText" maxlength="10000" rows="7" placeholder="Type or paste questions here…"></textarea><small>Do not include personal or confidential information.</small></label>
+      <label class="website-field" aria-hidden="true">Leave this empty<input id="websiteField" tabindex="-1" autocomplete="off" /></label>
+    </div>
+    <p class="local-warning" id="backendNotice">Public sharing is not connected yet. Complete the Supabase setup in the repository README to accept and share submissions across devices.</p>
+    <button class="primary-button submit-button" id="submitUpload" type="submit">Submit for review <span>♡</span></button>
+  </form></dialog>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <footer><a class="footer-brand" href="#top">Raisoni <span>College Hub</span></a><span>Made with ♡ for students</span><button id="footerShare" class="footer-share">Share this hub ↗</button></footer>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
