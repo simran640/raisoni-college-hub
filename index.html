@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Raisoni College Hub - PYQs and important questions" />
+  <title>Raisoni College Hub</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <a class="brand" href="#" aria-label="Raisoni College Hub home">
+      <span class="brand-mark">R</span>
+      <span><strong>Raisoni</strong><small>College Hub</small></span>
+    </a>
+    <nav class="nav-actions" aria-label="Main navigation">
+      <button class="nav-link active" data-scroll="explore">Explore</button>
+      <button class="nav-link" data-scroll="upload">Upload</button>
+      <button class="icon-button" id="themeToggle" aria-label="Toggle theme">☀</button>
+      <button class="avatar" id="profileButton" aria-label="Open profile">S</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="explore">
+      <div class="hero-copy">
+        <span class="eyebrow">STUDENT RESOURCE PORTAL</span>
+        <h1>Learn smarter.<br /><span>Prepare better.</span></h1>
+        <p>Find previous year questions and important questions for every branch and semester.</p>
+        <a class="primary-button" href="#branches">Explore Resources <span>→</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="book book-back"></div>
+        <div class="book book-front">
+          <div class="book-line"></div>
+          <div class="book-line short"></div>
+          <div class="book-check">✓</div>
+        </div>
+        <div class="float-card card-one">PYQ</div>
+        <div class="float-card card-two">IMP</div>
+      </div>
+    </section>
+
+    <section class="branches-section" id="branches">
+      <div class="section-heading">
+        <div><span class="eyebrow">CHOOSE YOUR PATH</span><h2>Engineering Branches</h2></div>
+        <div class="search-box"><span>⌕</span><input id="branchSearch" type="search" placeholder="Search branch" /></div>
+      </div>
+      <div class="branch-grid" id="branchGrid"></div>
+    </section>
+
+    <section class="resource-section" id="resourceSection" hidden>
+      <button class="back-button" id="backButton">← All branches</button>
+      <div class="resource-header">
+        <div><span class="eyebrow">SELECT SEMESTER</span><h2 id="selectedBranchName">Branch</h2></div>
+      </div>
+      <div class="semester-tabs" id="semesterTabs"></div>
+      <div class="subject-panel">
+        <div class="panel-head">
+          <h3 id="semesterTitle">Semester 1</h3>
+          <span id="resourceCount">0 resources</span>
+        </div>
+        <div id="subjectList" class="subject-list"></div>
+      </div>
+    </section>
+
+    <section class="upload-section" id="upload">
+      <div>
+        <span class="eyebrow">CONTRIBUTE</span>
+        <h2>Share with your campus</h2>
+        <p>Upload a PYQ or important question set for review.</p>
+      </div>
+      <button class="primary-button" id="openUpload">Upload a Question <span>+</span></button>
+    </section>
+  </main>
+
+  <dialog id="uploadModal">
+    <form id="uploadForm" method="dialog">
+      <div class="modal-header"><div><span class="eyebrow">NEW RESOURCE</span><h2>Upload Question</h2></div><button type="button" class="close-button" id="closeModal">×</button></div>
+      <div class="form-grid">
+        <label>Branch<select id="uploadBranch" required></select></label>
+        <label>Semester<select id="uploadSemester" required></select></label>
+        <label>Subject Name<input id="subjectName" required placeholder="e.g. Data Structures" /></label>
+        <label>Question Type<select id="questionType" required><option>PYQ</option><option>Important Questions</option><option>Mid Semester</option><option>End Semester</option></select></label>
+        <label class="full-width">Year<input id="questionYear" type="number" min="2000" max="2030" placeholder="2025" required /></label>
+        <label class="full-width dropzone" id="dropzone"><input id="fileInput" type="file" accept=".pdf,.jpg,.jpeg,.png" required /><span class="upload-icon">↑</span><strong id="fileLabel">Choose or drop a PDF/image</strong><small>PDF, JPG or PNG</small></label>
+      </div>
+      <button class="primary-button submit-button" type="submit">Submit for Review <span>→</span></button>
+    </form>
+  </dialog>
+
+  <div class="toast" id="toast" role="status"></div>
+  <footer><span>© 2026 Raisoni College Hub</span><span>Built for students</span></footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
